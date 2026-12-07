@@ -20,7 +20,7 @@ A comprehensive Laravel-based Cinema Management System. This project serves as a
 
 ## 🛠️ Tech Stack
 
-*   **Framework:** Laravel 11
+*   **Framework:** Laravel 12
 *   **Language:** PHP
 *   **Database:** MySQL (Eloquent ORM)
 *   **Frontend:** Laravel Blade, HTML5, CSS3, JavaScript
